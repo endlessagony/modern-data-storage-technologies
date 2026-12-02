@@ -1,0 +1,40 @@
+source:
+  name: Individual Household Electric Power Consumption (UCI ML Repository, id 235)
+  page: https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption
+  # GitHub mirror of the original UCI zip, byte-identical archive
+  url: https://raw.githubusercontent.com/jbrownlee/Datasets/master/household_power_consumption.zip
+  sha256: 9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff
+  license: CC BY 4.0
+  citation: "Hebrail, G. & Berard, A. (2006). Individual Household Electric Power Consumption. UCI ML Repository. https://doi.org/10.24432/C58K54"
+
+object: one minute of electricity metering in a single house in Sceaux, France (Dec 2006 - Nov 2010)
+id: minutes since 1970-01-01 of the local wall-clock timestamp (Date + Time read as UTC, so it is unique and stable)
+
+features:
+  global_active_power: household minute-averaged active power, kW
+  global_reactive_power: household minute-averaged reactive power, kW
+  voltage: minute-averaged voltage, V
+  global_intensity: minute-averaged current, A
+  sub_metering_1: kitchen (dishwasher, oven, microwave), Wh per minute
+  sub_metering_2: laundry room (washer, dryer, fridge, light), Wh per minute
+  sub_metering_3: water heater and air conditioner, Wh per minute
+  sub_metering_rest: everything else, global_active_power*1000/60 - sub_metering_1..3, Wh per minute
+
+cleaning:
+  missing: drop the row if any feature is null, NaN or +-inf (the raw file marks gaps with '?')
+  negative_rest: sub_metering_rest below 0 comes from rounding of the inputs and is clipped to 0
+  outliers: winsorize every feature to its winsor_quantiles of the work part
+  log1p: [global_active_power, global_reactive_power, global_intensity, sub_metering_1, sub_metering_2, sub_metering_3, sub_metering_rest]
+  scaling: z-score with mean and std of the work part only
+
+seed: 42
+partitions: 8
+holdout_percent: 10        # rows with xxhash64(id, seed) % 100 < holdout_percent never touch scaling or training
+winsor_quantiles: [0.001, 0.999]
+control_size: 10000
+
+paths:
+  raw_zip: data/raw/household_power_consumption.zip
+  prepared: data/prepared.parquet
+  control: tests/data/control.csv
+  profile: results/data_profile.json
