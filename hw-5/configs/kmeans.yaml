@@ -1,0 +1,21 @@
+model:
+  k: 6                 # picked in experiments (elbow + silhouette + stability), see report.md
+  init: k-means++      # random | k-means++
+  seed: 5              # best of the 5 elbow seeds at k=6 (seed 2 reaches the same WCSS), see elbow_runs.csv
+  max_iter: 50
+  tol: 1.0e-4          # stop when no center moved farther than tol (same rule as Spark ML)
+
+partitions: 8
+
+experiments:
+  seeds: [1, 2, 3, 4, 5]
+  k_values: [2, 3, 4, 5, 6, 7, 8, 9, 10]
+  k_candidates: [5, 6, 7]           # neighbours around the elbow, compared by silhouette and stability
+  silhouette_sample_percent: 5      # fixed sample: pmod(xxhash64(id, 'silhouette-sample'), 100) < 5
+  timing_repeats: 3                 # measured repeats per seed, after one warm-up run
+
+paths:
+  predictions: data/predictions.parquet
+  centers: results/centers.json
+  history: results/history.csv
+  partial_states: results/partial_states_example.json

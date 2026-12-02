@@ -1,0 +1,164 @@
+{
+  "k": 6,
+  "init": "k-means++",
+  "seed": 5,
+  "max_iter": 50,
+  "tol": 0.0001,
+  "n": 1844717,
+  "d": 8,
+  "partitions": 8,
+  "iterations": 20,
+  "stop_reason": "converged",
+  "wcss_final": 5220738.3561983295,
+  "wcss_note": "history.csv row i: WCSS before update i; wcss_final: WCSS of the saved centers",
+  "features": [
+    "global_active_power",
+    "global_reactive_power",
+    "voltage",
+    "global_intensity",
+    "sub_metering_1",
+    "sub_metering_2",
+    "sub_metering_3",
+    "sub_metering_rest"
+  ],
+  "cluster_sizes": [
+    282282,
+    709266,
+    411436,
+    48790,
+    56719,
+    336224
+  ],
+  "cluster_wcss": [
+    1310740.999,
+    1328504.803,
+    1018104.352,
+    297504.583,
+    429300.103,
+    836583.517
+  ],
+  "centers_scaled": [
+    [
+      1.188087,
+      0.282309,
+      -0.544964,
+      1.174838,
+      -0.083146,
+      -0.133569,
+      0.4269,
+      1.701766
+    ],
+    [
+      -0.88094,
+      -0.588391,
+      0.358697,
+      -0.949965,
+      -0.222171,
+      -0.328218,
+      -0.718212,
+      -0.610525
+    ],
+    [
+      0.60928,
+      -0.134035,
+      -0.164078,
+      0.681113,
+      -0.140754,
+      -0.158931,
+      1.335338,
+      -0.248506
+    ],
+    [
+      1.906743,
+      0.612902,
+      -0.877852,
+      1.749748,
+      0.002878,
+      4.661862,
+      0.479614,
+      0.608493
+    ],
+    [
+      2.133004,
+      0.695216,
+      -1.088823,
+      1.926256,
+      5.341439,
+      0.273184,
+      0.570787,
+      0.767668
+    ],
+    [
+      -0.521225,
+      0.961997,
+      0.212709,
+      -0.394735,
+      -0.190771,
+      0.276428,
+      -0.643275,
+      -0.054554
+    ]
+  ],
+  "centers_original_units": [
+    {
+      "global_active_power": 2.1466,
+      "global_reactive_power": 0.149,
+      "voltage": 239.0794,
+      "global_intensity": 8.9118,
+      "sub_metering_1": 0.1014,
+      "sub_metering_2": 0.2664,
+      "sub_metering_3": 4.7276,
+      "sub_metering_rest": 24.6224
+    },
+    {
+      "global_active_power": 0.2962,
+      "global_reactive_power": 0.0573,
+      "voltage": 242.0012,
+      "global_intensity": 1.2352,
+      "sub_metering_1": 0.0093,
+      "sub_metering_2": 0.113,
+      "sub_metering_3": 0.2852,
+      "sub_metering_rest": 4.0568
+    },
+    {
+      "global_active_power": 1.4552,
+      "global_reactive_power": 0.1042,
+      "voltage": 240.3109,
+      "global_intensity": 6.0122,
+      "sub_metering_1": 0.0622,
+      "sub_metering_2": 0.2452,
+      "sub_metering_3": 17.7437,
+      "sub_metering_rest": 5.5195
+    },
+    {
+      "global_active_power": 3.2817,
+      "global_reactive_power": 0.1858,
+      "voltage": 238.0031,
+      "global_intensity": 13.8308,
+      "sub_metering_1": 0.1626,
+      "sub_metering_2": 29.4742,
+      "sub_metering_3": 5.1355,
+      "sub_metering_rest": 10.8962
+    },
+    {
+      "global_active_power": 3.7178,
+      "global_reactive_power": 0.1951,
+      "voltage": 237.321,
+      "global_intensity": 15.7841,
+      "sub_metering_1": 32.3199,
+      "sub_metering_2": 0.6585,
+      "sub_metering_3": 5.9108,
+      "sub_metering_rest": 12.3022
+    },
+    {
+      "global_active_power": 0.5123,
+      "global_reactive_power": 0.226,
+      "voltage": 241.5291,
+      "global_intensity": 2.2987,
+      "sub_metering_1": 0.0294,
+      "sub_metering_2": 0.6621,
+      "sub_metering_3": 0.4172,
+      "sub_metering_rest": 6.4701
+    }
+  ]
+}
