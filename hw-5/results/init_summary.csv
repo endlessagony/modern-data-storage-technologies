@@ -1,0 +1,5 @@
+,wcss_start,wcss_start,wcss_start,wcss_start,wcss_final,wcss_final,wcss_final,wcss_final,iterations,iterations,iterations,iterations,init_seconds,init_seconds,init_seconds,init_seconds,total_seconds,total_seconds,total_seconds,total_seconds
+,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max
+init,,,,,,,,,,,,,,,,,,,,
+k-means++,10268923.82,2506607.965,7807467.644,14474095.862,5416726.912,252010.313,5220738.356,5837189.479,32.0,13.546,20,50,2.594,0.149,2.441,2.797,18.097,6.29,12.069,25.936
+random,10576860.656,1259504.971,9456823.768,12678681.755,5316352.24,213799.115,5220738.36,5698807.724,31.4,10.262,20,42,0.421,0.125,0.339,0.642,17.06,5.924,10.648,23.099

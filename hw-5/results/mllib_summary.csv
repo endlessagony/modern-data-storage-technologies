@@ -1,0 +1,3 @@
+impl,N,d,k,partitions,iterations_median,iterations_min,iterations_max,wcss_mean,wcss_min,wcss_max,silhouette_mean,silhouette_min,silhouette_max,prep_s_median,train_s_median,train_s_min,train_s_max,assign_s_median,peak_rss_mb_median,peak_rss_mb_max,runs
+own,1844717,8,6,8,24.0,20,50,5416726.9119,5220738.3562,5837189.4791,0.4516,0.4296,0.5238,8.1602,15.7776,13.5621,28.9934,1.2213,3144.7344,3412.1445,15
+mllib,1844717,8,6,8,35.0,24,45,5291914.0025,5220738.3605,5399378.4811,0.4504,0.4348,0.5128,3.2202,36.409,28.1369,47.9221,0.3499,3331.8789,3820.75,15
