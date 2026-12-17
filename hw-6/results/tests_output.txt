@@ -1,0 +1,8 @@
+../tests/test_logreg.py::test_sigmoid_extremes PASSED                    [ 14%]
+../tests/test_logreg.py::test_gradient_finite_differences PASSED         [ 28%]
+../tests/test_logreg.py::test_one_step_reduces_loss PASSED               [ 42%]
+../tests/test_logreg.py::test_partition_sum_equals_batch PASSED          [ 57%]
+../tests/test_logreg.py::test_split_and_init_reproducible PASSED         [ 71%]
+../tests/test_logreg.py::test_parts_disjoint PASSED                      [ 85%]
+../tests/test_logreg.py::test_nan_stops_training PASSED                  [100%]
+======================== 7 passed, 2 warnings in 12.68s ========================

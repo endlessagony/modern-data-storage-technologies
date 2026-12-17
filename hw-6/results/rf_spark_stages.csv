@@ -1,0 +1,23 @@
+stage_id,name,tasks,executor_run_ms,input_bytes,shuffle_read_bytes,shuffle_write_bytes,spill_bytes
+611,take at DatasetUtils.scala:193,8,19,54573008,0,448,0
+614,take at DatasetUtils.scala:193,1,0,0,448,0,0
+616,take at DecisionTreeMetadata.scala:119,1,2,6821568,0,0,0
+618,aggregate at DecisionTreeMetadata.scala:125,8,127,54573008,0,0,0
+620,flatMap at RandomForest.scala:1039,8,134,54573008,0,627401,0
+621,collectAsMap at RandomForest.scala:1054,5,41,0,627401,0,0
+623,mapPartitions at RandomForest.scala:644,8,2620,54573008,0,524846,0
+624,collectAsMap at RandomForest.scala:663,8,9,0,524846,0,0
+626,mapPartitions at RandomForest.scala:644,8,1684,113014288,0,840017,0
+627,collectAsMap at RandomForest.scala:663,8,10,0,840017,0,0
+629,mapPartitions at RandomForest.scala:644,8,2165,113014288,0,1411779,0
+630,collectAsMap at RandomForest.scala:663,8,29,0,1411779,0,0
+632,mapPartitions at RandomForest.scala:644,8,2517,113014288,0,2408951,0
+633,collectAsMap at RandomForest.scala:663,8,63,0,2408951,0,0
+635,mapPartitions at RandomForest.scala:644,8,3796,113014288,0,4279541,0
+636,collectAsMap at RandomForest.scala:663,8,120,0,4279541,0,0
+638,mapPartitions at RandomForest.scala:644,8,6269,113014288,0,7645865,0
+639,collectAsMap at RandomForest.scala:663,8,122,0,7645865,0,0
+641,mapPartitions at RandomForest.scala:644,8,9364,113014288,0,13166591,0
+642,collectAsMap at RandomForest.scala:663,8,232,0,13166591,0,0
+644,mapPartitions at RandomForest.scala:644,8,15029,113014288,0,21513742,0
+645,collectAsMap at RandomForest.scala:663,8,427,0,21513742,0,0

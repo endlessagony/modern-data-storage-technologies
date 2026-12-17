@@ -1,0 +1,58 @@
+{
+  "custom_sgd": {
+    "learning_rate": 2.0,
+    "l2": 0.0001,
+    "batch_fraction": 0.2,
+    "patience": 3,
+    "best_iteration": 40,
+    "features": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5"
+    ],
+    "w": [
+      2.754182974427031,
+      -1.7327318221876682,
+      -3.163108071553333,
+      0.6089668804084988,
+      0.595612616922202
+    ],
+    "b": 0.17684822761794466
+  },
+  "spark_logreg": {
+    "regParam": 0.0001,
+    "elasticNetParam": 0.0,
+    "maxIter": 100,
+    "tol": 1e-06,
+    "standardization": false,
+    "iterations": 11,
+    "w": [
+      7.017779317204569,
+      -4.747740545186564,
+      -8.154153836118793,
+      1.4805014583734746,
+      1.484659462883812
+    ],
+    "b": 0.9492309010345097
+  },
+  "random_forest": {
+    "numTrees": 50,
+    "maxDepth": 8,
+    "maxBins": 32,
+    "featureSubsetStrategy": "sqrt",
+    "subsamplingRate": 0.8,
+    "seed": 42,
+    "trees_built": 50,
+    "max_tree_depth": 8,
+    "total_nodes": 13546,
+    "feature_importances": {
+      "x1": 0.2930414545697814,
+      "x2": 0.141931560297332,
+      "x3": 0.5469749233447455,
+      "x4": 0.009046409252183052,
+      "x5": 0.009005652535958045
+    }
+  }
+}

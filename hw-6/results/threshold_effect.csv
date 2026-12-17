@@ -1,0 +1,16 @@
+model,threshold,precision,recall
+custom_sgd,0.3,0.6757,0.9893
+custom_sgd,0.4,0.7796,0.9281
+custom_sgd,0.5,0.8669,0.8075
+custom_sgd,0.6,0.9296,0.6425
+custom_sgd,0.7,0.9659,0.4475
+spark_logreg,0.3,0.7767,0.9326
+spark_logreg,0.4,0.8154,0.8883
+spark_logreg,0.5,0.8491,0.8397
+spark_logreg,0.6,0.8785,0.7849
+spark_logreg,0.7,0.9077,0.7186
+random_forest,0.3,0.8801,0.9717
+random_forest,0.4,0.913,0.9516
+random_forest,0.5,0.9386,0.9273
+random_forest,0.6,0.9594,0.8947
+random_forest,0.7,0.9736,0.8582

@@ -1,0 +1,53 @@
+# Single source of parameters for every stage. Paths are relative to homework_07/.
+paths:
+  ratings: data/ml-20m/ratings.csv
+  dataset_readme: data/ml-20m/README.txt
+  split: data/processed/split.parquet
+  models: data/models
+  checkpoints: data/checkpoints
+  results: results
+
+spark:
+  master: local[2]
+  driver_memory: 5g
+  shuffle_partitions: 8
+
+seed: 42
+k: 10
+relevance_threshold: 4.0      # a test movie is relevant if rating >= 4.0
+
+sample:
+  # Keep users with userId % user_mod == 0 (all their ratings). 1 = full data set.
+  # 20 = 5% of users: used for the submitted run because of the time limit.
+  user_mod: 20
+
+split:
+  # Inside each user, rows are ordered by (timestamp, movieId).
+  # train_end = max(1, floor(n * train_pct / 100))
+  # valid_end = max(train_end, floor(n * (train_pct + valid_pct) / 100)); the rest is test.
+  train_pct: 70
+  valid_pct: 15
+
+als:
+  implicit_prefs: false
+  cold_start_strategy: drop
+  candidates: 100             # oversized ALS list before removing seen movies
+  stage1:                     # full grid at max_iter 10: 3 ranks x 2 regParams = 6 runs
+    rank: [32, 64, 128]
+    reg_param: [0.05, 0.1]
+    max_iter: 10
+  stage2:                     # top_n best (rank, regParam) pairs of stage 1 by valid P@10, retrained
+    top_n: 2
+    max_iter: 20
+
+selection:
+  metric: p_at_10             # chosen on the validation part only
+  relative_tolerance: 0.02    # runs within 2% of the best P@10 are treated as equal...
+  min_user_coverage: 0.99     # ...if they cover enough users; the fastest of them wins
+
+popularity:
+  min_count: 20               # minimum train ratings, protects from a single high rating
+  pool: 1000                  # max popularity rank a fallback list may reach
+
+groups:
+  rare_max_train: 25          # 1..25 train ratings = rare history, >25 = sufficient, 0 = cold start

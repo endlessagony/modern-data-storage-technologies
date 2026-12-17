@@ -1,0 +1,37 @@
+{
+  "rows_by_part": {
+    "test": 152339,
+    "train": 692561,
+    "valid": 148798
+  },
+  "split_rule": {
+    "train_pct": 70,
+    "valid_pct": 15
+  },
+  "users_without_valid": 0,
+  "users_without_test": 0,
+  "train_users": 6924,
+  "train_movies": 12266,
+  "valid": {
+    "rows": 148798,
+    "users": 6924,
+    "movies": 10175,
+    "cold_users": 0,
+    "cold_user_share": 0.0,
+    "cold_movies": 1056,
+    "cold_movie_share": 0.10378378378378378,
+    "rows_with_cold_movie": 1261,
+    "cold_movie_row_share": 0.00847457627118644
+  },
+  "test": {
+    "rows": 152339,
+    "users": 6924,
+    "movies": 11402,
+    "cold_users": 0,
+    "cold_user_share": 0.0,
+    "cold_movies": 1903,
+    "cold_movie_share": 0.1669005437642519,
+    "rows_with_cold_movie": 2496,
+    "cold_movie_row_share": 0.016384510860646323
+  }
+}

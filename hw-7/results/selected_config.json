@@ -1,0 +1,13 @@
+{
+  "fixed_at": "2026-12-17T17:00:35.712263+00:00",
+  "run_id": "r128_reg0.05_it20",
+  "params": {
+    "rank": 128,
+    "regParam": 0.05,
+    "maxIter": 20,
+    "seed": 42,
+    "implicitPrefs": false
+  },
+  "model_path": "data/models/r128_reg0.05_it20",
+  "reason": "best valid p_at_10 = 0.0245; 1 run(s) within 2% of it with user coverage >= 0.99: ['r128_reg0.05_it20']; chosen the cheapest one, r128_reg0.05_it20 (p_at_10 = 0.0245, fit+transform+recommend = 192.9 s)"
+}

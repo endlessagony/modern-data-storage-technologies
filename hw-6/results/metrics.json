@@ -1,0 +1,207 @@
+{
+  "custom_sgd": {
+    "params": {
+      "learning_rate": 2.0,
+      "l2": 0.0001,
+      "batch_fraction": 0.2,
+      "patience": 3,
+      "best_iteration": 40,
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ],
+      "w": [
+        2.754182974427031,
+        -1.7327318221876682,
+        -3.163108071553333,
+        0.6089668804084988,
+        0.595612616922202
+      ],
+      "b": 0.17684822761794466
+    },
+    "test": {
+      "rows": 75339,
+      "id_hash_sum": 5984670508412666928
+    },
+    "pr_auc": 0.9296786808752977,
+    "roc_auc": 0.9442871645347535,
+    "log_loss": 0.3912892829546718,
+    "accuracy": 0.858851325342784,
+    "threshold": 0.5,
+    "precision": 0.8668711852490972,
+    "recall": 0.8074713499032594,
+    "fit_seconds_median": 38.958,
+    "fit_repeats": 3,
+    "predict_seconds_median": 0.105,
+    "predict_repeats": 3,
+    "tuning_seconds_median": 257.829,
+    "tuning_repeats": 1
+  },
+  "spark_logreg": {
+    "params": {
+      "regParam": 0.0001,
+      "elasticNetParam": 0.0,
+      "maxIter": 100,
+      "tol": 1e-06,
+      "standardization": false,
+      "iterations": 11,
+      "w": [
+        7.017779317204569,
+        -4.747740545186564,
+        -8.154153836118793,
+        1.4805014583734746,
+        1.484659462883812
+      ],
+      "b": 0.9492309010345097
+    },
+    "test": {
+      "rows": 75339,
+      "id_hash_sum": 5984670508412666928
+    },
+    "pr_auc": 0.9298544376949947,
+    "roc_auc": 0.9445171045468616,
+    "log_loss": 0.29876859953253365,
+    "accuracy": 0.8619971064123495,
+    "threshold": 0.5,
+    "precision": 0.8491361146228403,
+    "recall": 0.8397082899240959,
+    "fit_seconds_median": 2.069,
+    "fit_repeats": 3,
+    "predict_seconds_median": 0.385,
+    "predict_repeats": 3,
+    "tuning_seconds_median": null,
+    "tuning_repeats": 0
+  },
+  "random_forest": {
+    "params": {
+      "numTrees": 50,
+      "maxDepth": 8,
+      "maxBins": 32,
+      "featureSubsetStrategy": "sqrt",
+      "subsamplingRate": 0.8,
+      "seed": 42,
+      "trees_built": 50,
+      "max_tree_depth": 8,
+      "total_nodes": 13546,
+      "feature_importances": {
+        "x1": 0.2930414545697814,
+        "x2": 0.141931560297332,
+        "x3": 0.5469749233447455,
+        "x4": 0.009046409252183052,
+        "x5": 0.009005652535958045
+      }
+    },
+    "test": {
+      "rows": 75339,
+      "id_hash_sum": 5984670508412666928
+    },
+    "pr_auc": 0.985718168730827,
+    "roc_auc": 0.9877640671172089,
+    "log_loss": 0.15886181619635184,
+    "accuracy": 0.9405221731108722,
+    "threshold": 0.5,
+    "precision": 0.9386223936362541,
+    "recall": 0.9272510790296175,
+    "fit_seconds_median": 25.401,
+    "fit_repeats": 3,
+    "predict_seconds_median": 0.881,
+    "predict_repeats": 3,
+    "tuning_seconds_median": 104.472,
+    "tuning_repeats": 1
+  },
+  "threshold_table": [
+    [
+      "custom_sgd",
+      0.3,
+      0.6757,
+      0.9893
+    ],
+    [
+      "custom_sgd",
+      0.4,
+      0.7796,
+      0.9281
+    ],
+    [
+      "custom_sgd",
+      0.5,
+      0.8669,
+      0.8075
+    ],
+    [
+      "custom_sgd",
+      0.6,
+      0.9296,
+      0.6425
+    ],
+    [
+      "custom_sgd",
+      0.7,
+      0.9659,
+      0.4475
+    ],
+    [
+      "spark_logreg",
+      0.3,
+      0.7767,
+      0.9326
+    ],
+    [
+      "spark_logreg",
+      0.4,
+      0.8154,
+      0.8883
+    ],
+    [
+      "spark_logreg",
+      0.5,
+      0.8491,
+      0.8397
+    ],
+    [
+      "spark_logreg",
+      0.6,
+      0.8785,
+      0.7849
+    ],
+    [
+      "spark_logreg",
+      0.7,
+      0.9077,
+      0.7186
+    ],
+    [
+      "random_forest",
+      0.3,
+      0.8801,
+      0.9717
+    ],
+    [
+      "random_forest",
+      0.4,
+      0.913,
+      0.9516
+    ],
+    [
+      "random_forest",
+      0.5,
+      0.9386,
+      0.9273
+    ],
+    [
+      "random_forest",
+      0.6,
+      0.9594,
+      0.8947
+    ],
+    [
+      "random_forest",
+      0.7,
+      0.9736,
+      0.8582
+    ]
+  ]
+}

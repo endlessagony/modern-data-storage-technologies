@@ -1,0 +1,16 @@
+{
+  "n_users": 6924,
+  "time_violations_train_valid": 0,
+  "time_violations_valid_test": 0,
+  "time_violations_train_test": 0,
+  "order_key_violations": 0,
+  "users_with_equal_time_on_border": 2502,
+  "users_without_train": 0,
+  "users_without_valid": 0,
+  "users_without_test": 0,
+  "users_without_valid_and_test": 0,
+  "overlapping_pairs": 0,
+  "rows_before": 993698,
+  "rows_after": 993698,
+  "rows_lost": 0
+}

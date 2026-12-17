@@ -1,0 +1,24 @@
+{
+  "schema_version": "v1",
+  "seed": 42,
+  "rows_total": 500000,
+  "schema": "struct<id:bigint,x1:double,x2:double,x3:double,x4:double,x5:double,label:double,part:string>",
+  "split_rule": "pmod(xxhash64(id,'split'),100): <70 train, <85 valid, else test",
+  "parts": {
+    "test": {
+      "rows": 75339,
+      "class1_share": 0.44592,
+      "distinct_id": 75339
+    },
+    "train": {
+      "rows": 349539,
+      "class1_share": 0.44992,
+      "distinct_id": 349539
+    },
+    "valid": {
+      "rows": 75122,
+      "class1_share": 0.44742,
+      "distinct_id": 75122
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "v1",
+  "seed": 42,
+  "rows": 10000000,
+  "partitions": 8,
+  "data_path": "data/dataset.parquet",
+  "features": ["x1", "x2", "x3", "x4", "x5"],
+  "split": {"train_lt": 70, "valid_lt": 85},
+  "primary_metric": "pr_auc",
+  "threshold": 0.5,
+  "threshold_grid": [0.3, 0.4, 0.5, 0.6, 0.7],
+  "repeats": 3,
+  "spark": {"master": "local[2]", "driver_memory": "4g", "shuffle_partitions": 8},
+  "sgd": {
+    "learning_rates": [0.1, 0.5, 2.0],
+    "l2": [0.0001, 0.01],
+    "batch_fraction": 0.2,
+    "max_iter": 40,
+    "patience": 3,
+    "min_delta": 0.0001,
+    "init_std": 0.01,
+    "curve_config": {"learning_rate": 2.0, "l2": 0.0001}
+  },
+  "spark_lr": {"regParam": 0.0001, "elasticNetParam": 0.0, "maxIter": 100, "tol": 1e-6},
+  "rf": {
+    "numTrees": [20, 50],
+    "maxDepth": [5, 8],
+    "maxBins": [32],
+    "featureSubsetStrategy": ["sqrt", "all"],
+    "subsamplingRate": 0.8,
+    "budget_seconds": 1800
+  }
+}
