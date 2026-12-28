@@ -1,0 +1,27 @@
+-[ RECORD 1 ]--------------------+--------------------------
+segment                          | 1
+name                             | недавние, частые
+customers                        | 1489
+customers_pct                    | 30.07
+avg_r_days                       | 5.36
+avg_f_orders                     | 12.25
+avg_m_rub                        | 24986.74
+avg_check_rub                    | 2039.31
+returned                         | 1015
+return_rate_pct                  | 68.17
+october_revenue_rub              | 4644574
+october_revenue_per_customer_rub | 3119.26
+-[ RECORD 2 ]--------------------+--------------------------
+segment                          | 0
+name                             | давно не покупали, редкие
+customers                        | 3463
+customers_pct                    | 69.93
+avg_r_days                       | 29.35
+avg_f_orders                     | 4.01
+avg_m_rub                        | 6079.44
+avg_check_rub                    | 1516.36
+returned                         | 1219
+return_rate_pct                  | 35.20
+october_revenue_rub              | 4574314
+october_revenue_per_customer_rub | 1320.91
+

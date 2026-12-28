@@ -1,0 +1,10 @@
+         rule          | violations |                                                details                                                
+-----------------------+------------+-------------------------------------------------------------------------------------------------------
+ raw_date_range        |          0 | 
+ raw_order_conflict    |          1 | order_id=26774: строка 2 (2803, 2026-09-30, 1300, paid) / строка 42880 (2803, 2026-09-30, 1301, paid)
+ raw_positive_integers |          0 | 
+ raw_required_fields   |          0 | 
+ raw_status            |          0 | 
+ raw_window_covered    |          0 | 
+(6 rows)
+

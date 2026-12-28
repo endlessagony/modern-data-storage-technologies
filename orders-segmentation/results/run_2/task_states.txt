@@ -1,0 +1,12 @@
+dag_id              | logical_date | task_id        | state   | start_date                       | end_date                        
+====================+==============+================+=========+==================================+=================================
+orders_segmentation |              | train_segments | success | 2026-12-28T22:46:16.909749+00:00 | 2026-12-28T22:46:32.840823+00:00
+orders_segmentation |              | load_raw       | success | 2026-12-28T22:46:11.963040+00:00 | 2026-12-28T22:46:12.359388+00:00
+orders_segmentation |              | check_raw      | success | 2026-12-28T22:46:13.008456+00:00 | 2026-12-28T22:46:13.347779+00:00
+orders_segmentation |              | build_ods      | success | 2026-12-28T22:46:14.062957+00:00 | 2026-12-28T22:46:14.262495+00:00
+orders_segmentation |              | build_mart     | success | 2026-12-28T22:46:33.064192+00:00 | 2026-12-28T22:46:33.178874+00:00
+orders_segmentation |              | build_dds      | success | 2026-12-28T22:46:14.806565+00:00 | 2026-12-28T22:46:15.095204+00:00
+orders_segmentation |              | check_dds      | success | 2026-12-28T22:46:15.856841+00:00 | 2026-12-28T22:46:16.115404+00:00
+orders_segmentation |              | check_mart     | success | 2026-12-28T22:46:34.109662+00:00 | 2026-12-28T22:46:34.229348+00:00
+orders_segmentation |              | publish        | success | 2026-12-28T22:46:34.717744+00:00 | 2026-12-28T22:46:34.851881+00:00
+                                                                                                                                   
