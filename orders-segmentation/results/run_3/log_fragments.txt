@@ -1,0 +1,8 @@
+2026-12-28T22:46:43.248946Z [load_raw] orders_conflict.csv: загружено строк 42879, версия 52a3e1764915bf534a58065cfb03f0a9592b6e7b6ef876556366acaec50f5750
+2026-12-28T22:46:44.505412Z [check_raw] raw_date_range: 0
+2026-12-28T22:46:44.505477Z [check_raw] Публикация остановлена, нарушения: [('raw_order_conflict', 1, 'order_id=26774: строка 2 (2803, 2026-09-30, 1300, paid) / строка 42880 (2803, 2026-09-30, 1301, paid)')]
+2026-12-28T22:46:44.505514Z [check_raw] raw_order_conflict: 1
+2026-12-28T22:46:44.505539Z [check_raw] raw_positive_integers: 0
+2026-12-28T22:46:44.505559Z [check_raw] raw_required_fields: 0
+2026-12-28T22:46:44.505578Z [check_raw] raw_status: 0
+2026-12-28T22:46:44.505593Z [check_raw] raw_window_covered: 0

@@ -1,0 +1,25 @@
+-[ RECORD 1 ]-------+-------------------------------------------
+as_of               | 2026-10-01
+k                   | 2
+is_selected         | t
+sse                 | 6725.401857561889
+silhouette          | 0.6704343024841752
+model_segment_sizes | {"0": 3463, "1": 1489}
+mart_customers      | 4952
+mart_segment_sizes  | {"0": 3463, "1": 1489}
+algorithm           | kmeans_rfm_zscore_v1
+data_version        | 0b9f286492fe
+run_id              | control_1_20261228T224540
+-[ RECORD 2 ]-------+-------------------------------------------
+as_of               | 2026-10-01
+k                   | 4
+is_selected         | f
+sse                 | 2605.766486818503
+silhouette          | 0.6024748252853378
+model_segment_sizes | {"0": 784, "1": 1692, "2": 1594, "3": 882}
+mart_customers      | 
+mart_segment_sizes  | 
+algorithm           | kmeans_rfm_zscore_v1
+data_version        | 0b9f286492fe
+run_id              | control_1_20261228T224540
+

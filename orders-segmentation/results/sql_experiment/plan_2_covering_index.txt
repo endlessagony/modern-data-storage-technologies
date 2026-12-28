@@ -1,0 +1,29 @@
+GroupAggregate  (cost=0.28..256.91 rows=2 width=76) (actual time=0.706..0.977 rows=2 loops=1)
+  Group Key: segment
+  Buffers: shared hit=27
+  ->  Index Only Scan using customer_segments_report_idx on customer_segments  (cost=0.28..194.94 rows=4952 width=20) (actual time=0.014..0.501 rows=4952 loops=1)
+        Index Cond: (as_of = '2026-10-01'::date)
+        Heap Fetches: 0
+        Buffers: shared hit=27
+Planning Time: 0.055 ms
+Execution Time: 0.993 ms
+
+GroupAggregate  (cost=0.28..256.91 rows=2 width=76) (actual time=0.717..0.987 rows=2 loops=1)
+  Group Key: segment
+  Buffers: shared hit=27
+  ->  Index Only Scan using customer_segments_report_idx on customer_segments  (cost=0.28..194.94 rows=4952 width=20) (actual time=0.012..0.558 rows=4952 loops=1)
+        Index Cond: (as_of = '2026-10-01'::date)
+        Heap Fetches: 0
+        Buffers: shared hit=27
+Planning Time: 0.051 ms
+Execution Time: 1.002 ms
+
+GroupAggregate  (cost=0.28..256.91 rows=2 width=76) (actual time=0.663..0.995 rows=2 loops=1)
+  Group Key: segment
+  Buffers: shared hit=27
+  ->  Index Only Scan using customer_segments_report_idx on customer_segments  (cost=0.28..194.94 rows=4952 width=20) (actual time=0.012..0.500 rows=4952 loops=1)
+        Index Cond: (as_of = '2026-10-01'::date)
+        Heap Fetches: 0
+        Buffers: shared hit=27
+Planning Time: 0.128 ms
+Execution Time: 1.012 ms

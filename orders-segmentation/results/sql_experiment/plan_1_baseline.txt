@@ -1,0 +1,41 @@
+Sort  (cost=384.87..384.88 rows=2 width=76) (actual time=0.976..0.977 rows=2 loops=1)
+  Sort Key: segment
+  Sort Method: quicksort  Memory: 25kB
+  Buffers: shared hit=261
+  ->  HashAggregate  (cost=384.80..384.86 rows=2 width=76) (actual time=0.973..0.974 rows=2 loops=1)
+        Group Key: segment
+        Batches: 1  Memory Usage: 24kB
+        Buffers: shared hit=261
+        ->  Seq Scan on customer_segments  (cost=0.00..322.90 rows=4952 width=20) (actual time=0.055..0.455 rows=4952 loops=1)
+              Filter: (as_of = '2026-10-01'::date)
+              Buffers: shared hit=261
+Planning Time: 0.048 ms
+Execution Time: 0.996 ms
+
+Sort  (cost=384.87..384.88 rows=2 width=76) (actual time=0.937..0.938 rows=2 loops=1)
+  Sort Key: segment
+  Sort Method: quicksort  Memory: 25kB
+  Buffers: shared hit=261
+  ->  HashAggregate  (cost=384.80..384.86 rows=2 width=76) (actual time=0.934..0.935 rows=2 loops=1)
+        Group Key: segment
+        Batches: 1  Memory Usage: 24kB
+        Buffers: shared hit=261
+        ->  Seq Scan on customer_segments  (cost=0.00..322.90 rows=4952 width=20) (actual time=0.032..0.414 rows=4952 loops=1)
+              Filter: (as_of = '2026-10-01'::date)
+              Buffers: shared hit=261
+Planning Time: 0.041 ms
+Execution Time: 0.952 ms
+
+Sort  (cost=384.87..384.88 rows=2 width=76) (actual time=0.840..0.841 rows=2 loops=1)
+  Sort Key: segment
+  Sort Method: quicksort  Memory: 25kB
+  Buffers: shared hit=261
+  ->  HashAggregate  (cost=384.80..384.86 rows=2 width=76) (actual time=0.837..0.838 rows=2 loops=1)
+        Group Key: segment
+        Batches: 1  Memory Usage: 24kB
+        Buffers: shared hit=261
+        ->  Seq Scan on customer_segments  (cost=0.00..322.90 rows=4952 width=20) (actual time=0.019..0.332 rows=4952 loops=1)
+              Filter: (as_of = '2026-10-01'::date)
+              Buffers: shared hit=261
+Planning Time: 0.037 ms
+Execution Time: 0.854 ms
